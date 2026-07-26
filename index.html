@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Products Manager</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+
+    <body>
+
+    <div class="container">
+
+    <div class="firstCard">
+        <img src="images/new-product (1).png" alt="test2">
+        <div class="textCard">
+            <h1>Products Manager</h1>
+            <p class="subtitle">Manage your products using JavaScript and Local Storage.</p>
+        </div>
+    </div>
+
+        <div class="big-box">
+
+            <div class="editCard">
+                <h6>Fill in the details below to add a new product or update an existing one.</h6>
+            </div>
+
+            <div class="detailsCard">
+
+                <div class="nameCard">
+                    <p class="name">Product Name</p>
+                    <input type="text" class="productName" id="productName" placeholder="🏷   Enter product name">
+                </div>
+
+                <div class="quantityCard">
+                    <p class="quantity">Product Quantity</p>
+                    <input type="number" class="productQuantity" id="productQuantity" placeholder="🗳  Enter quantity">
+                </div>
+
+                <div class="priceCard">
+                    <p class="price">Product Price ($)</p>
+                    <input type="number" class="productPrice" id="productPrice" placeholder="$  Enter price">
+                </div>
+
+            </div>
+
+            <button class="saveBtn" id="saveBtn">➕   Save Product</button>
+
+        </div>
+
+        <p class="message" id="message"></p>
+
+        <div class="list-box">
+            <h2>📰  Products</h2>
+            <div id="productList">
+            </div>
+
+        </div>
+    </div>
+
+<p class ="myName">Made with ❤️ by future engineer <span>Fatima</span></p>
+        
+
+    <script src="script.js"></script>
+    </body>
+
+</html>
